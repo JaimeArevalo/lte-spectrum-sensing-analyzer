@@ -1,0 +1,171 @@
+{
+  "experiment_name": "felix_20000_muestras_lte",
+  "timestamp": "20250629_180338",
+  "wifi_band": {
+    "start_freq": 2400,
+    "end_freq": 2485,
+    "channel_bandwidth": 22
+  },
+  "analysis_results": {
+    "1": {
+      "channel": 1,
+      "center_frequency": 2412,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "2": {
+      "channel": 2,
+      "center_frequency": 2417,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "3": {
+      "channel": 3,
+      "center_frequency": 2422,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "4": {
+      "channel": 4,
+      "center_frequency": 2427,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "5": {
+      "channel": 5,
+      "center_frequency": 2432,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "6": {
+      "channel": 6,
+      "center_frequency": 2437,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "7": {
+      "channel": 7,
+      "center_frequency": 2442,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "8": {
+      "channel": 8,
+      "center_frequency": 2447,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "9": {
+      "channel": 9,
+      "center_frequency": 2452,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "10": {
+      "channel": 10,
+      "center_frequency": 2457,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "11": {
+      "channel": 11,
+      "center_frequency": 2462,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "12": {
+      "channel": 12,
+      "center_frequency": 2467,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "13": {
+      "channel": 13,
+      "center_frequency": 2472,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    },
+    "14": {
+      "channel": 14,
+      "center_frequency": 2484,
+      "is_occupied": true,
+      "confidence": 0.7969999999999999,
+      "occupation_rate": 0.9,
+      "samples_analyzed": 50,
+      "occupied_samples": 45,
+      "free_samples": 5,
+      "status": "OCUPADO"
+    }
+  },
+  "summary": {
+    "total_channels": 14,
+    "occupied_channels": 14,
+    "free_channels": 0,
+    "occupation_percentage": 100.0
+  }
+}

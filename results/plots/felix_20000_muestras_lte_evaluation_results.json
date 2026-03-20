@@ -1,0 +1,35 @@
+{
+  "accuracy": 0.90325,
+  "precision": 0.916830439940884,
+  "recall": 0.90325,
+  "f1_score": 0.9024554939012944,
+  "precision_per_class": [
+    0.9920683343502136,
+    0.8415925455315544
+  ],
+  "recall_per_class": [
+    0.813,
+    0.9935
+  ],
+  "f1_per_class": [
+    0.8936521022258862,
+    0.9112588855767025
+  ],
+  "confusion_matrix": [
+    [
+      1626,
+      374
+    ],
+    [
+      13,
+      1987
+    ]
+  ],
+  "roc_auc": 0.97860125,
+  "pr_auc": 0.9801608464294933,
+  "sensitivity": 0.9935,
+  "specificity": 0.813,
+  "support": null,
+  "num_samples": 4000,
+  "num_classes": 2
+}
